@@ -1,32 +1,140 @@
-# 💫 About Me:
-<br><br>👋 Hey there! I'm Ishan Berry, a passionate Backend Developer hailing from the historic city of Agra, India. With a strong foundation in Java and API integration, I thrive on crafting efficient solutions that streamline processes and elevate user experiences.<br><br>🌟 My journey includes being a finalist in the Rajasthan Police Hackathon 1.0, where I designed and implemented SMS and Feedback APIs, integrating Cloudinary for image uploads, and optimizing complaint filing workflows for the Rajasthan Police Feedback System.<br><br>🚀 Recently, I've been immersed in developing a robust Spring Boot Task Manager application with MySQL, utilizing Thymeleaf to deliver a dynamic and intuitive user interface. My projects reflect my commitment to clean code, solid architecture, and continuous learning.<br><br>💡 Beyond coding, I'm a curious learner currently pursuing a B.Tech in Computer Science at GLA University. I love collaborating on innovative projects and contributing to open-source communities.<br><br>🔧 My toolkit includes API Integration, Java (Core & Swing), Spring Boot, JDBC, Git, and more. Let's connect and explore the possibilities of software development together!<br><br>
+# 👋 Hey, I'm Ishan Berry
 
+### Backend Engineer | Java & Spring Boot | Python & FastAPI | Cloud & AI Engineering | Indie Developer 🚀
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ishan-berry-989045203/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/24906712)
+I'm a software developer passionate about building scalable backend systems, intelligent applications, and products that solve real-world business problems.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ishanberry&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ishanberry&theme=vue-dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanberry&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+With professional experience in backend engineering and a growing journey as an **indie developer**, I enjoy taking ideas from concept to production — understanding business requirements, choosing the right technology, designing reliable architectures, and deploying applications to the cloud.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ishanberry&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I'm technology-adaptable rather than limited to a single stack. Whether it's Java, Python, AI integrations, or cloud infrastructure, I enjoy exploring the right tools to solve the problem at hand.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 💻 **Backend Engineering:** Java, Spring Boot, Python, FastAPI, REST APIs
+- 🤖 **AI Engineering:** Generative AI, LLM Integrations, AI Agents, Spring AI
+- ☁️ **Cloud & DevOps:** AWS, Azure, Docker, CI/CD, Cloud Deployments
+- 🗄️ **Databases & Infrastructure:** PostgreSQL, MySQL, Redis
+- 🚀 **Indie Development:** Building and launching products independently, from architecture to deployment.
+- 🏆 **Achievement:** Finalist – Rajasthan Police Hackathon 1.0 (Top 100 out of 1,600 teams).
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ishanberry&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-### MY PORTFOLIO WEBSITE
-https://ishandevportfolio.vercel.app/
-
-### MY  HACKATHON PROJECT 
-(https://github.com/Arunodaya9027/RJPOLICE_HACK_1224_Atulya_1)
 ---
-[![](https://visitcount.itsvg.in/api?id=ishanberry&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💼 Professional Experience
+
+**Backend Engineer | Telusko**
+
+Worked on backend systems and product development, contributing to applications designed to serve large user bases.
+
+- Developed backend functionality using Java, Spring Boot, Python, and FastAPI.
+- Contributed to LMS infrastructure supporting approximately 1–2 lakh users.
+- Worked on real-time quiz and examination systems supporting 5,000+ concurrent users.
+- Implemented real-time communication, event-driven workflows, and scalable backend services.
+- Worked with PostgreSQL, Redis, WebSockets, cloud infrastructure, and API integrations.
+
+---
+
+## 🚀 Indie Developer Journey
+
+I enjoy building products independently, not just writing code but also handling architecture, infrastructure, deployment, product decisions, and business requirements.
+
+### 🧠 Kinoven – AI-Powered Personalized Learning
+
+Building an AI-powered learning platform focused on personalized education.
+
+- Personalized learning roadmaps and skill graphs.
+- AI-powered tutoring and learning assistance.
+- Personalized courses, practice, and revision.
+- Context-aware AI experiences with long-term learning memory.
+- Backend architecture and LLM integrations.
+- Cloud deployment and infrastructure.
+
+**Tech:** Java, Spring Boot, Spring AI, PostgreSQL, Azure AI Foundry, Docker, Next.js.
+
+### 🧾 Simply Bil – GST Billing & Accounting Software
+
+Developing a desktop-oriented billing and accounting solution designed to simplify business operations for Indian businesses.
+
+- GST-focused billing and invoicing workflows.
+- Business-level data management and local persistence.
+- Machine-bound software licensing and activation.
+- Backend architecture, database management, and application security.
+- Exploring reliable distribution and update mechanisms.
+
+**Focus:** Java, Desktop Development, Database Management, Software Licensing, Business Workflows.
+
+---
+
+## 🏆 Achievements & Projects
+
+**Rajasthan Police Hackathon 1.0 – Finalist**
+
+- Ranked among the Top 100 teams out of 1,600 participating teams.
+- Contributed to the Rajasthan Police Feedback System.
+- Worked on SMS integration, feedback APIs, image uploads using Cloudinary, and complaint management workflows.
+
+**Real-Time Quiz & Examination Platform**
+
+- Developed real-time backend capabilities for a large-scale quiz and examination platform during professional experience.
+- Supported 5,000+ concurrent users.
+- Worked with WebSockets, Ably Pub/Sub, Redis, PostgreSQL, and AWS RDS.
+- Achieved leaderboard response latency below 100ms.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Backend & Frameworks**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+**Databases & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**AI & Integrations**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=ishanberry&theme=vue-dark&hide_border=true&include_all_commits=true&count_private=false)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=ishanberry&theme=vue-dark&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ishanberry&theme=vue-dark&hide_border=true&layout=compact)
+
+---
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with developers, founders, and people building interesting products.
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/ishan-berry-989045203/)
+- 🌍 Portfolio: [ishanberry.me](https://www.ishanberry.me)
+- 💻 GitHub: [@ishanberry](https://github.com/ishanberry)
+- 📚 Stack Overflow: [My Profile](https://stackoverflow.com/users/24906712)
+
+---
+
+**Build. Learn. Experiment. Ship. Repeat. 🚀**
